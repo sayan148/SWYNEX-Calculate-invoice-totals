@@ -1,0 +1,13 @@
+INVENTORY BILLING CLI - SIMULATED INVOICE
+Input: /mnt/data/inventory_billing_cli/normal-test.csv
+Amounts are integer cents; no tax or discount applied.
+
+ITEM_ID      NAME              QTY   UNIT_CENTS   LINE_CENTS
+--------------------------------------------------------------
+TEST-101     Widget              2          125          250
+TEST-102     Gadget              3          200          600
+
+Accepted lines: 2
+Rejected lines: 0
+INVOICE TOTAL (cents): 850
+INVOICE TOTAL (currency units): 8.50

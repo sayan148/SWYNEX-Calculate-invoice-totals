@@ -1,0 +1,13 @@
+INVENTORY BILLING CLI - SIMULATED INVOICE
+Input: /mnt/data/inventory_billing_cli/constraint-input.csv
+Amounts are integer cents; no tax or discount applied.
+
+ITEM_ID      NAME              QTY   UNIT_CENTS   LINE_CENTS
+--------------------------------------------------------------
+REJECTED TEST-001    : requested quantity 5 exceeds stock 2
+TEST-002     Valid control        2          125          250
+
+Accepted lines: 1
+Rejected lines: 1
+INVOICE TOTAL (cents): 250
+INVOICE TOTAL (currency units): 2.50
