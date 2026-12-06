@@ -1,0 +1,216 @@
+test_case,expected_result,observed_status,observed_evidence
+Normal list and exit,Displays 24 supplied records and exits after saving.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): 
+ITEM_ID        NAME                QUANTITY  UNIT_PRICE_CENTS    STOCK
+--------------------------------------------------------------------------
+ITEM-0001      Sample B                   6               105       24
+ITEM-0002      Sample C                   6               122        3
+ITEM-0003      Sample A                   1               105       15
+ITEM-0004      Sample B                  11               147        9
+ITEM-0005      Sample B                   2               128       25
+ITEM-0006      Sample A                   3                77       23
+ITEM-0007      Sample C                   4               455       10
+ITEM-0008      Sample B"
+Invalid menu choice,Rejects menu choice 9 and continues.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Validation error: choose a menu option from 1 to 5.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Alphabetic menu choice,Rejects non-numeric menu text.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Validation error: choose a menu option from 1 to 5.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Blank menu choice,Rejects blank menu input.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Validation error: choose a menu option from 1 to 5.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Duplicate item ID,Rejects an existing item ID.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID: Validation error: duplicate item ID.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Negative quantity,Rejects negative quantity.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID: Item name: Quantity (whole number): Validation error: enter a non-negative whole number.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Alphabetic unit price,Rejects non-numeric unit price.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID: Item name: Quantity (whole number): Unit price in cents: Validation error: enter a non-negative whole number.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Zero values boundary,"Accepts zero quantity, zero price, and zero stock.",PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID: Item name: Quantity (whole number): Unit price in cents: Available stock: Item added. Save using option 4.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Saved 25 records to inventory-store.csv.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Unknown item ID update,Rejects stock update for an unknown item.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID to update: Validation error: item ID not found.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Negative stock update,Rejects negative stock and leaves saved record unchanged.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID to update: New stock (non-negative whole number): Validation error: enter a non-negative whole number.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Integer overflow input,Rejects integer values outside signed 64-bit range.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID: Item name: Quantity (whole number): Validation error: enter a non-negative whole number.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Overlong menu input,Rejects menu input longer than the input buffer.,PASS,"Initialized inventory-store.csv from supplied practice data (24 records).
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Validation error: menu choice is too long.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye."
+Empty practice file,Fails safely when supplied CSV is empty.,PASS,ERROR: cannot load inventory-store.csv or practice-data.csv
