@@ -1,4 +1,0 @@
-test_id,test_case,expected,observed,pass_fail,evidence
-T01,Normal input,Normal test: 2 valid rows; (2×125)+(3×200) = 850 cents,"Exit 0; 2 accepted, 0 rejected; total 850 cents (8.50)",PASS,normal-output.txt; console run returned 0
-T02,Missing or empty input,Header-only CSV; no data rows; expect clear error and non-zero exit,Exit 2; ERROR: input contains no data rows; no output invoice retained,PASS,empty-input.csv; stderr captured; exit code 2
-T03,Constraint violation,One row requests 5 units with stock 2; expect rejection; valid control line totals 250 cents,Exit 0; TEST-001 rejected; TEST-002 accepted; total 250 cents,PASS,constraint-output.txt; console run returned 0
