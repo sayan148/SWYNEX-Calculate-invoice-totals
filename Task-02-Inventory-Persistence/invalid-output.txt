@@ -1,0 +1,1 @@
+ERROR: stock must be a non-negative whole number

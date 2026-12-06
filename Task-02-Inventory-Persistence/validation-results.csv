@@ -1,0 +1,6 @@
+test_id,scenario,expected_result,observed_result,evidence,status
+T01,Initialize from supplied practice data,Create store with 24 records,Created inventory-store.csv with 24 records,init-output.txt and inventory-store.csv,PASS
+T02,Add a new record,Add ITEM-9001 and persist it,Added ITEM-9001 and saved 25 records,add-output.txt and inventory-store.csv,PASS
+T03,Update stock then reload in a new process,ITEM-9001 stock remains 9 after restart,Reloaded file shows ITEM-9001 DemoWidget quantity 2 unit price 150 stock 9,list-after-restart.txt,PASS
+T04,Reject duplicate item ID,Reject duplicate without modifying data,Duplicate item_id rejected; exit code 2,duplicate-output.txt and negative-test-codes.txt,PASS
+T05,Reject negative stock,Reject negative stock value,Negative stock rejected; exit code 2,invalid-output.txt and negative-test-codes.txt,PASS
