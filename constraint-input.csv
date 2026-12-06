@@ -1,3 +1,0 @@
-item_id,name,quantity,unit_price,stock
-TEST-001,Constraint case,5,250,2
-TEST-002,Valid control,2,125,5
