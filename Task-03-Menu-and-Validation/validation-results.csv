@@ -1,0 +1,9 @@
+test_id,test_case,expected_result,observed_result,status,evidence
+V01,Valid menu option 1,Inventory list is displayed,Inventory list displayed with 25 records,PASS,menu-demo-output.txt
+V02,Valid add operation,New unique record is added,ITEM-9002 added and record count increased to 25,PASS,menu-demo-output.txt
+V03,Valid stock update,Existing item stock is updated,ITEM-9002 stock updated to 6 and saved,PASS,update-stock-output.txt
+V04,Persistence after restart,Saved record and stock remain available,Reloaded 25 records and ITEM-9002 stock is 6,PASS,menu-restart-output.txt
+V05,Negative stock input,Input is rejected,Negative value rejected with validation message,PASS,validation-negative-output.txt
+V06,Duplicate item ID,Duplicate record is rejected,Duplicate item ID rejected,PASS,validation-duplicate-output.txt
+V07,Unknown item ID,Update is rejected,Unknown item ID rejected,PASS,validation-missing-id-output.txt
+V08,Invalid menu choice,Choice outside 1-5 is rejected,Option 9 rejected,PASS,validation-menu-output.txt

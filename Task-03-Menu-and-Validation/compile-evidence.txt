@@ -1,0 +1,1 @@
+PASS: GCC compile completed with -Wall -Wextra -Wpedantic -O2

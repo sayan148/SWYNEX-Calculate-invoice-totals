@@ -1,0 +1,17 @@
+Loaded 25 records from inventory-store.csv.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Item ID to update: New stock (non-negative whole number): Validation error: enter a non-negative whole number.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye.

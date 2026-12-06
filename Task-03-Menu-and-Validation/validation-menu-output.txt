@@ -1,0 +1,17 @@
+Loaded 25 records from inventory-store.csv.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Validation error: choose a menu option from 1 to 5.
+
+=== SWYNEX INVENTORY BILLING CLI | TASK 03 ===
+1. View inventory
+2. Add inventory item
+3. Update item stock
+4. Save inventory
+5. Exit
+Choose an option (1-5): Inventory saved. Goodbye.
